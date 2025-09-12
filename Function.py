@@ -36,6 +36,49 @@ else:
 print(m(34,43,54))
 
 
+# Nested function
+def outer(x):
+    print("this is outer function")
+    def inner():
+        print("this is inner function")
+    inner()
+outer(9)
+
+# Nested function with values
+def login(pas):
+    print("enter inner function")
+    def ins(val):
+        if (val == pas):
+            print("you enter successfully")
+        else:
+            print(" not enter recheck your pass")
+    return ins
+v = login(123)
+print(v(987))
+
+
+# Nested function with values
+def st(key):
+    def nn(k):
+        if(k<key):
+            print("you are access")
+        else:
+            print("not access change value")
+    return nn
+b = st(89)
+print(b(8))
+
+# Nested function with values
+def cha(n):
+    def m(v):
+        if(v %2 !=0)and (n%2 !=0):
+            print("odd number")
+        else:
+            print("even number")
+    return m
+c = cha(88)
+print(c(12))
+
 
 
 # 1. EVEN and odd number find
@@ -126,4 +169,5 @@ def tra(a,b,c):
         print("this is triangle")
     else:
         print("this is not triangle")
+
 tra(4,5,6)
